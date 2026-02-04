@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Complaint</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Track Your Complaint</h1>
+            <p>Enter your Complaint ID to check the status</p>
+        </header>
+
+        <nav class="nav">
+            <a href="/" class="nav-btn">Submit Complaint</a>
+            <a href="/track" class="nav-btn active">Track Complaint</a>
+            <a href="/admin" class="nav-btn">Admin Dashboard</a>
+        </nav>
+
+        <div class="form-container">
+            <h2>Search Complaint</h2>
+            <form id="trackForm">
+                <div class="form-group">
+                    <label for="complaintId">Complaint ID</label>
+                    <input type="text" id="complaintId" name="complaintId" 
+                           placeholder="Enter your Complaint ID (e.g., CMP-2023-001)" required>
+                </div>
+                <button type="submit" class="submit-btn">Track Complaint</button>
+            </form>
+        </div>
+
+        <div id="trackingResults">
+            <!-- Complaint details will appear here -->
+        </div>
+
+        <div class="table-container">
+            <h3>Recent Complaints</h3>
+            <div id="complaintsList">
+                <!-- Complaints will be loaded here by JavaScript -->
+                <div class="spinner"></div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Community Complaint Tracking System © 2023</p>
+            <p>Need help? Contact: support@communitycomplaints.gov</p>
+        </footer>
+    </div>
+
+    <script src="track-script.js"></script>
+</body>
+</html>

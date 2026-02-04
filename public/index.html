@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Complaint System - Submit Complaint</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Community Complaint Tracking System</h1>
+            <p>Report community issues and help make your neighborhood better</p>
+        </header>
+
+        <nav class="nav">
+            <a href="/" class="nav-btn active">Submit Complaint</a>
+            <a href="/track" class="nav-btn">Track Complaint</a>
+            <a href="/admin" class="nav-btn">Admin Dashboard</a>
+        </nav>
+
+        <div class="form-container">
+            <h2>Submit New Complaint</h2>
+            <p class="subtitle">Please fill out the form below to report a community issue</p>
+            
+            <form id="complaintForm">
+                <div class="form-group">
+                    <label for="full_name">Full Name *</label>
+                    <input type="text" id="full_name" name="full_name" required 
+                           placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" 
+                           placeholder="Enter your email (optional)">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required 
+                           placeholder="Enter 10-digit phone number">
+                </div>
+
+                <div class="form-group">
+                    <label for="category_id">Complaint Category *</label>
+                    <select id="category_id" name="category_id" required>
+                        <option value="">Select a category</option>
+                        <option value="1">Street Light Faults</option>
+                        <option value="2">Garbage Collection</option>
+                        <option value="3">Water Supply</option>
+                        <option value="4">Road Damage</option>
+                        <option value="5">Drainage Problems</option>
+                        <option value="6">Noise Pollution</option>
+                        <option value="7">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="title">Complaint Title *</label>
+                    <input type="text" id="title" name="title" required 
+                           placeholder="Brief title of your complaint">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description *</label>
+                    <textarea id="description" name="description" required 
+                              placeholder="Please provide detailed description of the issue"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Location *</label>
+                    <input type="text" id="location" name="location" required 
+                           placeholder="Where is this issue located?">
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Complaint</button>
+            </form>
+        </div>
+
+        <div class="info-section">
+            <h3>What happens after you submit?</h3>
+            <div class="steps">
+                <div class="step">
+                    <h4>1. Get Complaint ID</h4>
+                    <p>You'll receive a unique ID to track your complaint</p>
+                </div>
+                <div class="step">
+                    <h4>2. Status Updates</h4>
+                    <p>Check your complaint status anytime using the tracking page</p>
+                </div>
+                <div class="step">
+                    <h4>3. Resolution</h4>
+                    <p>Our team will work on resolving your complaint</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Community Complaint Tracking System © 2023</p>
+            <p>For assistance, contact: support@communitycomplaints.gov</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

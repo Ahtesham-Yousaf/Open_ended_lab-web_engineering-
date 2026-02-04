@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Admin Dashboard</h1>
+            <p>Manage and update complaint statuses</p>
+        </header>
+
+        <nav class="nav">
+            <a href="/" class="nav-btn">Submit Complaint</a>
+            <a href="/track" class="nav-btn">Track Complaint</a>
+            <a href="/admin" class="nav-btn active">Admin Dashboard</a>
+        </nav>
+
+        <div class="dashboard-cards">
+            <div class="card">
+                <h3>Total Complaints</h3>
+                <p id="totalComplaints">0</p>
+            </div>
+            <div class="card">
+                <h3>Pending</h3>
+                <p id="pendingComplaints">0</p>
+            </div>
+            <div class="card">
+                <h3>In Progress</h3>
+                <p id="inProgressComplaints">0</p>
+            </div>
+            <div class="card">
+                <h3>Resolved</h3>
+                <p id="resolvedComplaints">0</p>
+            </div>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" class="search-input" 
+                   placeholder="Search complaints...">
+            <select id="statusFilter" class="filter-select">
+                <option value="all">All Status</option>
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Resolved">Resolved</option>
+                <option value="Closed">Closed</option>
+            </select>
+        </div>
+
+        <div class="table-container">
+            <h3>All Complaints</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Complaint ID</th>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Description</th>
+                        <th>Location</th>
+                        <th>Submitted By</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="adminComplaintsTable">
+                    <!-- Complaints will be loaded here by JavaScript -->
+                    <tr>
+                        <td colspan="9">
+                            <div class="spinner"></div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <footer class="footer">
+            <p>Admin Dashboard - Community Complaint Tracking System © 2023</p>
+            <p>Restricted Access</p>
+        </footer>
+    </div>
+
+    <script src="admin-script.js"></script>
+</body>
+</html>
